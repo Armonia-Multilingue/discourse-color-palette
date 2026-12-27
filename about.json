@@ -4,14 +4,16 @@
     "license_url": "https://github.com/Armonia-Multilingue/discourse-color-palette/blob/main/LICENSE",
     "color_schemes": {
         "Armonia Multilingue": {
-            "primary": "080762",
+            "primary": "29170d",
             "primary-low-mid": "bbbe0d",
+            "primary-medium": "870a46",
+            "primary-high": "#b0aaa3",
             "primary-900": "29170d",
             "primary-100": "fbfaf8",
             "primary-200": "bbbe0d",
             "primary-300": "870a46",
             "primary-400": "870a46",
-            "primary-700": "870a46",
+            "primary-700": "29170d",
             "secondary": "fbfaf8",
             "tertiary": "870a46",
             "tertiary-25": "bbbe0d",
