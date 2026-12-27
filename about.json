@@ -1,0 +1,31 @@
+{
+    "name": "Armonia Multilingue color scheme",
+    "about_url": "https://github.com/Armonia-Multilingue/discourse-color-palette/about.json",
+    "license_url": "https://github.com/Armonia-Multilingue/discourse-color-palette/blob/main/LICENSE",
+    "color_schemes": {
+        "Armonia Multilingue": {
+            "primary": "29170d",
+            "secondary": "fbfaf8",
+            "tertiary": "080762",
+            "quaternary": "870a46",
+            "header_background": "fbfaf8",
+            "header_primary": "080762",
+            "selected": "bbbe0d",
+            "hover": "bbbe0d",
+            "highlight": "bbbe0d",
+            "danger": "c80001",
+            "success": "009900",
+            "love": "870a46",
+            "primary-very-low": "f8f8f8",
+            "primary-low": "e9e9e9",
+            "primary-low-mid": "bdbdbd",
+            "primary-medium": "919191",
+            "primary-high": "646464",
+            "primary-very-high": "434343",
+            "secondary-low": "4d4d4d",
+            "secondary-medium": "gray",
+            "secondary-high": "a6a6a6",
+            "secondary-very-high": "ededed"
+        }
+    }
+}
